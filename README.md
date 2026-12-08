@@ -28,7 +28,3 @@ I build retrieval-augmented generation (RAG) systems, LLM evaluation pipelines a
 - **Cloud & DevOps:** Docker, Kubernetes, Helm, Prometheus, Grafana, GitHub Actions, CI/CD
 - **Databases:** PostgreSQL, Supabase, Firebase, SQLite
 - **Testing:** PyTest, JUnit
-
-## Experience
-
-- **Software Engineering Intern — Ooredoo Tunisia** (Jun – Aug 2025): built a React + Spring Boot dashboard for exploring Excel datasets and exporting filtered PDF reports.
